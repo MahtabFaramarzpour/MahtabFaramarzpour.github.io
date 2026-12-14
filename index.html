@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahtab Faramarzpour, Ph.D. · Water Resources Engineer</title>
+<meta name="description" content="Water resources engineer (Ph.D., hydraulic structures). Coupled SWAT–MODFLOW modelling, machine learning for hydrology and hydraulic structures. Seeking a postdoctoral position in hydrology and climate-adaptive water resources management.">
+<meta name="author" content="Mahtab Faramarzpour">
+<meta name="theme-color" content="#061b2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mahtab Faramarzpour, Ph.D. · Water Resources Engineer">
+<meta property="og:description" content="Process-based and data-driven models for climate-adaptive management of groundwater, rivers and hydraulic structures.">
+<meta property="og:image" content="https://mahtabfaramarzpour.github.io/assets/img/portrait.jpg">
+<meta property="og:url" content="https://mahtabfaramarzpour.github.io/">
+<link rel="canonical" href="https://mahtabfaramarzpour.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322b8c6'/%3E%3Cstop offset='1' stop-color='%230e5f8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 12c9 11 14 17 14 24a14 14 0 0 1-28 0c0-7 5-13 14-24z' fill='white' fill-opacity='.92'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  // theme and language are applied before first paint to avoid a flash
+  (function () {
+    try {
+      var t = localStorage.getItem('mf-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      var q = new URLSearchParams(location.search).get('lang');
+      var l = (q === 'fa' || q === 'en') ? q : localStorage.getItem('mf-lang');
+      if (l === 'fa') { document.documentElement.lang = 'fa'; document.documentElement.dir = 'rtl'; }
+    } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+    document.documentElement.classList.add('js');
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mahtab Faramarzpour",
+  "honorificSuffix": "Ph.D.",
+  "jobTitle": "Water Resources Engineer and Researcher",
+  "url": "https://mahtabfaramarzpour.github.io/",
+  "alumniOf": "Islamic Azad University, Science and Research Branch, Tehran",
+  "knowsAbout": ["Hydrology", "Groundwater–surface water interaction", "SWAT–MODFLOW", "Drought forecasting", "Machine learning for hydrology", "Hydraulic structures", "Dam engineering"],
+  "sameAs": [
+    "https://orcid.org/0009-0003-6999-8171",
+    "https://scholar.google.com/citations?user=OEMvm3UAAAAJ&hl=en",
+    "https://github.com/MahtabFaramarzpour"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v4L12 21l7-3.8v-4L12 17l-7-3.8z"/></symbol>
+    <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M8.2 7.2h1.5v9.6H8.2zM11.3 7.2h2.7c2.6 0 4 1.7 4 4.8s-1.4 4.8-4 4.8h-2.7zm1.5 1.4v6.8h1.1c1.7 0 2.6-1.2 2.6-3.4s-.9-3.4-2.6-3.4z"/><circle cx="8.95" cy="5.4" r="1"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Mahtab Faramarzpour, home">
+      <span class="brand__mark" aria-hidden="true">MF</span>
+      <span class="brand__name">Mahtab Faramarzpour</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#research" data-i18n="nav.research">Research</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#publications" data-i18n="nav.pubs">Publications</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#outlook" data-i18n="nav.outlook">Outlook</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav__tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="fa" aria-pressed="false" lang="fa">فارسی</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">
+        <svg class="ic ic--sun"><use href="#i-sun"/></svg>
+        <svg class="ic ic--moon"><use href="#i-moon"/></svg>
+      </button>
+      <button type="button" class="icon-btn nav__burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true">
+    <span class="blob blob--a"></span><span class="blob blob--b"></span><span class="blob blob--c"></span>
+    <svg class="waves" viewBox="0 0 2880 160" preserveAspectRatio="none">
+      <path class="wave w1" d="M0 80 C 240 20 480 140 720 80 S 1200 20 1440 80 S 1920 140 2160 80 S 2640 20 2880 80 V160 H0Z"/>
+      <path class="wave w2" d="M0 100 C 300 150 540 40 720 100 S 1140 150 1440 100 S 1980 40 2160 100 S 2580 150 2880 100 V160 H0Z"/>
+    </svg>
+  </div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow">Water Resources Engineer · Ph.D., Hydraulic Structures</p>
+      <h1 class="hero__name reveal" style="--d:80ms">Mahtab <span>Faramarzpour</span></h1>
+      <p class="hero__lede reveal" style="--d:160ms" data-i18n="hero.lede">I link physical models and data-driven methods to support climate-adaptive management of groundwater, rivers and hydraulic structures.</p>
+      <p class="status reveal" style="--d:220ms"><span class="status__dot" aria-hidden="true"></span><span data-i18n="hero.status">Open to postdoctoral positions in hydrology and climate-adaptive water resources management</span></p>
+      <div class="hero__cta reveal" style="--d:280ms">
+        <a class="btn btn--primary" href="#contact"><span data-i18n="hero.cta1">Get in touch</span><svg class="ic flip"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="#research"><span data-i18n="hero.cta2">Explore my research</span><svg class="ic"><use href="#i-down"/></svg></a>
+      </div>
+      <ul class="hero__links reveal" style="--d:340ms" aria-label="Profiles">
+        <li><a href="https://orcid.org/0009-0003-6999-8171" target="_blank" rel="noopener"><svg class="ic"><use href="#i-orcid"/></svg>ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=OEMvm3UAAAAJ&hl=en" target="_blank" rel="noopener"><svg class="ic"><use href="#i-scholar"/></svg>Google Scholar</a></li>
+        <li><a href="https://github.com/MahtabFaramarzpour" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub</a></li>
+        <li><a href="mailto:mahtab.faramarzpour.research@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Email</a></li>
+      </ul>
+    </div>
+    <div class="hero__photo reveal" style="--d:200ms">
+      <div class="arch" id="parallax">
+        <img src="assets/img/portrait.jpg" width="900" height="1350" alt="Mahtab Faramarzpour presenting at a lectern" data-i18n-alt="hero.alt" fetchpriority="high">
+      </div>
+      <span class="ring ring--1" aria-hidden="true"></span><span class="ring ring--2" aria-hidden="true"></span>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#stats" aria-label="Scroll down"><svg class="ic"><use href="#i-down"/></svg></a>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats" aria-label="At a glance">
+  <div class="wrap stats__grid">
+    <div class="stat reveal"><b data-count="6">6</b><span data-i18n="stat.articles">Journal articles</span><small data-i18n="stat.articles.sub">4 as first author</small></div>
+    <div class="stat reveal" style="--d:80ms"><b data-count="1">1</b><span data-i18n="stat.chapter">Springer book chapter</span><small>2022</small></div>
+    <div class="stat reveal" style="--d:160ms"><b data-count="4">4</b><span data-i18n="stat.review">Journals I review for</span><small data-i18n="stat.review.sub">Peer reviewer</small></div>
+    <div class="stat reveal" style="--d:240ms"><b data-count="8">8</b><span data-i18n="stat.teach">Years of teaching</span><small data-i18n="stat.teach.sub">Lectures and laboratory</small></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="kicker" data-i18n="about.kicker">Profile</p>
+      <h2 data-i18n="about.title">About me</h2>
+    </header>
+    <div class="about">
+      <div class="about__text">
+        <p class="lead reveal" data-i18n="about.p1">I am a water-resources engineer whose research links physical models and data-driven methods to support climate-adaptive management of groundwater, rivers and hydraulic structures.</p>
+        <p class="reveal" data-i18n="about.p2">My Ph.D. (Islamic Azad University, Science and Research Branch, Tehran; supervisor Dr Ali Saremi; awarded January 2025) coupled SWAT and MODFLOW to study how drought and climate change affect a heavily used aquifer in north-western Iran. Alongside it, I developed machine-learning and hybrid optimisation models for drought, groundwater and lake-level prediction, building on my M.Sc. work on the analysis of dams.</p>
+        <p class="reveal" data-i18n="about.p3">I have taught hydraulics and hydraulic structures at university level since 2018 and review for four journals. I am now seeking a postdoctoral position where I can learn new methods and settings, and bring modelling expertise to new problems.</p>
+      </div>
+      <aside class="edu reveal" style="--d:120ms" aria-labelledby="eduT">
+        <h3 id="eduT" data-i18n="edu.title">Education</h3>
+        <ol class="edu__list">
+          <li>
+            <span class="edu__yr" data-i18n="edu.y1">2017 – 2025</span>
+            <strong data-i18n="edu.phd">Ph.D., Water Engineering – Hydraulic Structures</strong>
+            <span data-i18n="edu.phd.inst">Islamic Azad University, Science and Research Branch, Tehran</span>
+            <small data-i18n="edu.phd.note">Supervisor: Dr Ali Saremi · awarded 13 January 2025. Thesis: surface- and groundwater management scenarios under climate change, Ajabshir plain.</small>
+          </li>
+          <li>
+            <span class="edu__yr" data-i18n="edu.y2">2013 – 2017</span>
+            <strong data-i18n="edu.msc">M.Sc., Water Structures</strong>
+            <span data-i18n="edu.msc.inst">Islamic Azad University, Kerman Branch</span>
+            <small data-i18n="edu.msc.note">Supervisor: Dr Mohsen Irandoust. Thesis: hydraulic failure in earth dams with GeoStudio, Safarood Dam.</small>
+          </li>
+          <li>
+            <span class="edu__yr" data-i18n="edu.y3">2008 – 2013</span>
+            <strong data-i18n="edu.bsc">B.Sc., Agricultural Engineering</strong>
+            <span data-i18n="edu.bsc.inst">Islamic Azad University, Kerman Branch</span>
+          </li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="section section--tint" id="research">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="kicker" data-i18n="res.kicker">Research</p>
+      <h2 data-i18n="res.title">One question, three lines of work</h2>
+      <p class="section__sub" data-i18n="res.sub">How can we manage scarce water reliably when climate, demand and data are all uncertain? I approach it with physical models that explain why a system behaves as it does, data-driven models that predict what comes next, and engineering analysis of the structures that control the water.</p>
+    </header>
+
+    <div class="cards cards--3">
+      <article class="card reveal">
+        <span class="card__num">01</span>
+        <h3 data-i18n="res.1.t">Coupled surface–groundwater modelling under climate change</h3>
+        <p data-i18n="res.1.p">A coupled SWAT–MODFLOW framework for the Ajabshir plain (2001–2019), driven by CMIP6 projections and used to test groundwater-withdrawal reductions of 5, 10 and 20%.</p>
+        <p class="card__res"><b data-i18n="lbl.showed">What it showed</b> <span data-i18n="res.1.r">Groundwater levels fell over the long term because of heavy withdrawal and weak surface–groundwater exchange. A 20% cut in withdrawal significantly improved aquifer conditions, and the steepest decline appeared under SSP5-8.5.</span></p>
+        <p class="card__where" dir="ltr"><span>Ph.D. thesis (2025) · Applied Water Science (2024)</span></p>
+      </article>
+      <article class="card reveal" style="--d:100ms">
+        <span class="card__num">02</span>
+        <h3 data-i18n="res.2.t">Machine learning for drought, groundwater and lakes</h3>
+        <p data-i18n="res.2.p">Prediction of the groundwater resource index (MARS, LSSVR), the SPI and SDI drought indices (ANFIS, LS-SVR) and Urmia Lake water levels (ANFIS and MLP hybridised with sunflower optimisation, with uncertainty analysis).</p>
+        <p class="card__res"><b data-i18n="lbl.showed">What it showed</b> <span data-i18n="res.2.r">Data-driven models reproduce drought and groundwater behaviour well, but the best model depends on the target. Accuracy drops at long lead times.</span></p>
+        <p class="card__where" dir="ltr"><span>Applied Water Science (2024) · J. Ecohydrology (2023) · Alexandria Eng. J. (2021)</span></p>
+      </article>
+      <article class="card reveal" style="--d:200ms">
+        <span class="card__num">03</span>
+        <h3 data-i18n="res.3.t">Hydraulic structures: seepage, stress and optimisation</h3>
+        <p data-i18n="res.3.p">Finite-element seepage and stress analyses (SEEP/W, SIGMA/W) of the Safarood earth dam, and shape optimisation of a concrete gravity dam (Tilari Dam) with invasive weed optimisation.</p>
+        <p class="card__res"><b data-i18n="lbl.showed">What it showed</b> <span data-i18n="res.3.r">Comparing hydraulic pressure with total stress in the dam core indicates hydraulic-fracturing potential. Optimisation reduced the cross-sectional area by 20% (inclined upstream face) and 26% (vertical upstream face).</span></p>
+        <p class="card__where" dir="ltr"><span>J. Soft Computing in Civil Eng. (2020) · J. Research in Ecology (2017) · Springer chapter (2022)</span></p>
+      </article>
+    </div>
+
+    <div class="flow reveal" aria-label="How the lines connect">
+      <div class="flow__step"><b data-i18n="flow.1">Process-based models</b><span>SWAT · MODFLOW · GeoStudio</span></div>
+      <svg class="ic flow__arr flip" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <div class="flow__step"><b data-i18n="flow.2">Data-driven models</b><span>MARS · LSSVR · ANFIS · hybrids</span></div>
+      <svg class="ic flow__arr flip" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <div class="flow__step"><b data-i18n="flow.3">Scenarios</b><span data-i18n="flow.3s">climate · withdrawal · design</span></div>
+      <svg class="ic flow__arr flip" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <div class="flow__step flow__step--end"><b data-i18n="flow.4">Decision-ready evidence</b></div>
+    </div>
+
+    <!-- Flagship -->
+    <article class="flagship reveal" id="flagship">
+      <div class="flagship__head">
+        <p class="kicker" data-i18n="fl.kicker">Flagship project · Ph.D. thesis</p>
+        <h3 data-i18n="fl.title">Surface and groundwater management under climate change: the Ajabshir plain</h3>
+        <p data-i18n="fl.sub">Evaluation, forecasting and development of surface- and groundwater management scenarios with a coupled SWAT–MODFLOW model, with machine learning for groundwater-drought prediction.</p>
+      </div>
+      <div class="flagship__grid">
+        <div class="diagram" role="img" aria-label="Workflow of the coupled SWAT–MODFLOW and machine-learning framework" data-i18n-aria="fl.diagram.aria">
+          <div class="dg__col">
+            <span class="dg__label" data-i18n="fl.in">Inputs</span>
+            <div class="dg__box"><b data-i18n="fl.in1">Observed climate and hydrology</b><small>2001–2019</small></div>
+            <div class="dg__box"><b data-i18n="fl.in2">Drought indices</b><small data-i18n="fl.in2s">meteorological and hydrological</small></div>
+            <div class="dg__box"><b data-i18n="fl.in3">CMIP6 projections</b><small data-i18n="fl.in3s">future climate scenarios (incl. SSP5-8.5)</small></div>
+          </div>
+          <div class="dg__col dg__col--mid">
+            <span class="dg__label" data-i18n="fl.mod">Models</span>
+            <div class="dg__pair">
+              <div class="dg__box dg__box--model"><b>SWAT</b><small data-i18n="fl.swat">surface water</small></div>
+              <div class="dg__link" aria-hidden="true"></div>
+              <div class="dg__box dg__box--model"><b>MODFLOW</b><small data-i18n="fl.modflow">groundwater</small></div>
+            </div>
+            <small class="dg__note" data-i18n="fl.coupling">surface–groundwater interaction</small>
+            <div class="dg__box dg__box--ml"><b>MARS · LSSVR</b><small data-i18n="fl.ml">groundwater resource index (GRI), checked with RMSE, MAE, NSE</small></div>
+          </div>
+          <div class="dg__col">
+            <span class="dg__label" data-i18n="fl.out">Outputs</span>
+            <div class="dg__box dg__box--out"><b data-i18n="fl.out1">Groundwater trends and surface–groundwater exchange</b></div>
+            <div class="dg__box dg__box--out"><b data-i18n="fl.out2">GRI prediction</b><small data-i18n="fl.out2s">MARS slightly ahead of LSSVR</small></div>
+            <div class="dg__box dg__box--out"><b data-i18n="fl.out3">Management scenarios</b><small data-i18n="fl.out3s">−5 / −10 / −20% withdrawal</small></div>
+          </div>
+        </div>
+        <div class="flagship__side">
+          <div class="kpis">
+            <div class="kpi"><b>0.83 | 0.80</b><span data-i18n="kpi.1">NSE of MARS | LSSVR for GRI prediction, 2001–2019 (as reported in the published abstract)</span></div>
+            <div class="kpi"><b>−20%</b><span data-i18n="kpi.2">groundwater withdrawal: the reduction that significantly improved aquifer conditions</span></div>
+            <div class="kpi"><b>5 · 10 · 20%</b><span data-i18n="kpi.3">withdrawal-reduction strategies compared under climate-change scenarios</span></div>
+          </div>
+          <div class="flagship__facts">
+          <ul class="ticks">
+            <li data-i18n="fl.f1">Groundwater levels declined over the long term because of excessive withdrawal and weak surface–groundwater interaction.</li>
+            <li data-i18n="fl.f2">MARS and LSSVR both predicted the GRI well; MARS was slightly more accurate.</li>
+            <li data-i18n="fl.f3">The steepest decline appeared under the SSP5-8.5 climate scenario.</li>
+            <li data-i18n="fl.f4">A 20% reduction in withdrawal significantly improved aquifer conditions.</li>
+          </ul>
+          <p class="note" data-i18n="fl.status">Ph.D. thesis, awarded 13 January 2025. The GRI-prediction component is published open access in Applied Water Science 14, 208 (2024).</p>
+          <a class="link" href="https://doi.org/10.1007/s13201-024-02224-0" target="_blank" rel="noopener"><span data-i18n="fl.link">Read the open-access paper</span><svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Selected studies -->
+    <h3 class="subhead reveal" data-i18n="sel.title">Selected studies</h3>
+    <div class="cards cards--2">
+      <article class="study reveal">
+        <div class="study__top"><span class="chip">2023</span><span class="chip chip--soft" data-i18n="sel.1.tag">Drought indices</span></div>
+        <h4 data-i18n="sel.1.t">Predicting drought indices with machine learning</h4>
+        <dl>
+          <dt data-i18n="lbl.q">Question</dt><dd data-i18n="sel.1.q">Can ANFIS and LS-SVR predict meteorological and hydrological drought from precipitation and flow data alone?</dd>
+          <dt data-i18n="lbl.m">Method</dt><dd data-i18n="sel.1.m">ANFIS and LS-SVR predicted the SPI and the streamflow drought index (SDI) from local station data, 2001–2019, Ajabshir area. Evaluated with RMSE and MAPE.</dd>
+          <dt data-i18n="lbl.r">Result</dt><dd data-i18n="sel.1.r">LS-SVR outperformed ANFIS for both indices. The record shows severe meteorological drought in 2004–2011 and intensified hydrological drought in 2007–2011.</dd>
+        </dl>
+        <p class="ref" dir="ltr">Faramarzpour M, Saremi A, Khosrojerdi A, Babazadeh H. <i>Journal of Ecohydrology</i> 10(3):405–419, 2023.</p>
+        <a class="link" href="https://ije.ut.ac.ir/article_95485.html" target="_blank" rel="noopener"><span data-i18n="lbl.article">Article page</span><svg class="ic"><use href="#i-ext"/></svg></a>
+      </article>
+      <article class="study reveal" style="--d:100ms">
+        <div class="study__top"><span class="chip">2021</span><span class="chip chip--soft" data-i18n="sel.2.tag">Lake level</span></div>
+        <h4 data-i18n="sel.2.t">Hybrid AI for Urmia Lake water-level prediction</h4>
+        <dl>
+          <dt data-i18n="lbl.q">Question</dt><dd data-i18n="sel.2.q">Can hybrid AI–optimisation models predict lake levels reliably, with quantified uncertainty?</dd>
+          <dt data-i18n="lbl.m">Method</dt><dd data-i18n="sel.2.m">Improved ANFIS and MLP models hybridised with the sunflower optimisation (SO) algorithm, with lagged rainfall and temperature as inputs. Uncertainty analysis and water-harvesting scenarios under environmental constraints.</dd>
+          <dt data-i18n="lbl.r">Result</dt><dd data-i18n="sel.2.r">ANFIS–SO was most accurate (test RMSE 1.92 m) with the lowest uncertainty; accuracy fell at long lead times.</dd>
+        </dl>
+        <p class="ref" dir="ltr">Ehteram M, Ferdowsi A, Faramarzpour M, et al. <i>Alexandria Engineering Journal</i> 60(2):2193–2208, 2021.</p>
+        <a class="link" href="https://doi.org/10.1016/j.aej.2020.12.034" target="_blank" rel="noopener"><span>doi:10.1016/j.aej.2020.12.034</span><svg class="ic"><use href="#i-ext"/></svg></a>
+      </article>
+      <article class="study reveal">
+        <div class="study__top"><span class="chip">2020</span><span class="chip chip--soft" data-i18n="sel.3.tag">Dam optimisation</span></div>
+        <h4 data-i18n="sel.3.t">Shape optimisation of concrete gravity dams</h4>
+        <dl>
+          <dt data-i18n="lbl.q">Question</dt><dd data-i18n="sel.3.q">Can invasive weed optimisation (IWO) find lighter dam sections that still meet stress and stability criteria?</dd>
+          <dt data-i18n="lbl.m">Method</dt><dd data-i18n="sel.3.m">IWO applied to the cross-section of the Tilari Dam (India) in two configurations: inclined upstream face (M1) and vertical upstream face (M2).</dd>
+          <dt data-i18n="lbl.r">Result</dt><dd data-i18n="sel.3.r">20% (M1) and 26% (M2) smaller cross-sectional area than the prototype, with solutions comparable to other algorithms and faster convergence.</dd>
+        </dl>
+        <p class="ref" dir="ltr">Ferdowsi A, Hoseini SM, Farzin S, Faramarzpour M, Mousavi S-F. <i>J. Soft Computing in Civil Engineering</i> 4(3):65–78, 2020.</p>
+        <a class="link" href="https://doi.org/10.22115/scce.2020.224492.1196" target="_blank" rel="noopener"><span>doi:10.22115/scce.2020.224492.1196</span><svg class="ic"><use href="#i-ext"/></svg></a>
+      </article>
+      <article class="study reveal" style="--d:100ms">
+        <div class="study__top"><span class="chip">2017</span><span class="chip chip--soft" data-i18n="sel.4.tag">Earth dams</span></div>
+        <h4 data-i18n="sel.4.t">Arching and hydraulic fracturing in earth dams</h4>
+        <dl>
+          <dt data-i18n="lbl.q">Question</dt><dd data-i18n="sel.4.q">Can coupled seepage and stress modelling predict leakage behaviour and hydraulic-fracturing potential in a dam core?</dd>
+          <dt data-i18n="lbl.m">Method</dt><dd data-i18n="sel.4.m">Finite-element modelling with SEEP/W and SIGMA/W of the Safarood Dam (M.Sc. thesis), using realistic material properties; hydraulic pressure and total stress in the core were analysed.</dd>
+          <dt data-i18n="lbl.r">Result</dt><dd data-i18n="sel.4.r">Comparing hydraulic pressure with total stress in the core indicates hydraulic-fracturing potential, supporting dam-risk assessment.</dd>
+        </dl>
+        <p class="ref" dir="ltr">Faramarzpour M, Irandoust M. <i>Journal of Research in Ecology</i>, 2017; and <i>Applied Ecology and Environmental Research</i>, 2017.</p>
+        <a class="link" href="https://ecologyresearch.info/documents/EC0395-1.pdf" target="_blank" rel="noopener"><span data-i18n="lbl.fulltext">Full text</span><svg class="ic"><use href="#i-ext"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="kicker" data-i18n="prj.kicker">Projects</p>
+      <h2 data-i18n="prj.title">Dam engineering with GeoStudio</h2>
+      <p class="section__sub" data-i18n="prj.sub">Finite-element and limit-equilibrium analyses of earth dams, from my M.Sc. thesis and coursework.</p>
+    </header>
+    <div class="projects">
+      <article class="project reveal">
+        <div class="project__media project__media--2">
+          <figure><img loading="lazy" src="assets/img/fig-safarood-flownet.png" width="767" height="484" alt="Finite-element model of the Safarood Dam section with the computed seepage line" data-i18n-alt="prj.1.alt1"><figcaption data-i18n="prj.1.cap1">Safarood Dam section: finite-element seepage analysis (GeoStudio).</figcaption></figure>
+          <figure class="fig--chart"><img loading="lazy" src="assets/img/fig-arching.png" width="751" height="451" alt="Arching coefficient plotted against relative height along the dam core" data-i18n-alt="prj.1.alt2"><figcaption data-i18n="prj.1.cap2">Arching coefficient along the core centreline at first impounding.</figcaption></figure>
+        </div>
+        <div class="project__body">
+          <span class="chip chip--soft" data-i18n="prj.1.tag">M.Sc. thesis · 2013–2017</span>
+          <h3 data-i18n="prj.1.t">Hydraulic fracturing and arching in the Safarood Dam</h3>
+          <p data-i18n="prj.1.p">Coupled seepage and stress analysis (SEEP/W, SIGMA/W) of a clay-core earth dam, comparing one-stage and staged construction, end-of-construction and first-impounding conditions, deformation of the core, the arching coefficient, and the margin between reservoir pressure and total stress in the core.</p>
+          <p class="project__res"><b data-i18n="lbl.finding">Finding</b> <span data-i18n="prj.1.r">Where hydraulic pressure exceeds total stress in the core, cracks can open; the analysis flags this potential and supports dam-risk assessment.</span></p>
+        </div>
+      </article>
+      <article class="project project--rev reveal">
+        <div class="project__media">
+          <figure><img loading="lazy" src="assets/img/fig-slope.png" width="1049" height="557" alt="SLOPE/W model of a zoned earth dam showing the critical slip surface on the downstream shoulder" data-i18n-alt="prj.2.alt"><figcaption data-i18n="prj.2.cap">Critical slip surface on the downstream shoulder (SLOPE/W).</figcaption></figure>
+        </div>
+        <div class="project__body">
+          <span class="chip chip--soft" data-i18n="prj.2.tag">Course project · Earth dams</span>
+          <h3 data-i18n="prj.2.t">Seepage and slope stability of a zoned earth dam</h3>
+          <p data-i18n="prj.2.p">Steady seepage through a cored earth dam with a 16 m reservoir (SEEP/W): phreatic line, total head, pore-water pressure and velocity. Then downstream-slope stability by limit equilibrium (SLOPE/W), comparing Ordinary, Bishop and Janbu factors of safety and discussing design measures to improve stability.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section class="section section--tint" id="publications">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="kicker" data-i18n="pub.kicker">Outputs</p>
+      <h2 data-i18n="pub.title">Publications</h2>
+      <p class="section__sub"><span data-i18n="pub.sub">Peer-reviewed articles, a book chapter and conference papers. Full profile:</span> <a class="inline" href="https://scholar.google.com/citations?user=OEMvm3UAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a class="inline" href="https://orcid.org/0009-0003-6999-8171" target="_blank" rel="noopener">ORCID</a></p>
+    </header>
+
+    <h3 class="subhead reveal" data-i18n="pub.j">Journal articles</h3>
+    <ol class="pubs" dir="ltr">
+      <li class="pub reveal"><span class="pub__yr">2024</span><div><p><b>Faramarzpour M</b>, Saremi A, Khosrojerdi A, Babazadeh H. Evaluating machine learning models in predicting GRI drought indicators (case study: Ajabshir area). <i>Applied Water Science</i> 14: 208.</p><p class="pub__links"><a href="https://doi.org/10.1007/s13201-024-02224-0" target="_blank" rel="noopener">doi:10.1007/s13201-024-02224-0</a><span class="tag" data-i18n="pub.oa">open access</span></p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2023</span><div><p><b>Faramarzpour M</b>, Saremi A, Khosrojerdi A, Babazadeh H. Evaluation of machine learning models in predicting drought indicators (case study: Ajabshir area). <i>Journal of Ecohydrology</i> 10(3): 405–419.</p><p class="pub__links"><a href="https://ije.ut.ac.ir/article_95485.html" target="_blank" rel="noopener">ije.ut.ac.ir/article_95485</a></p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2021</span><div><p>Ehteram M, Ferdowsi A, <b>Faramarzpour M</b>, Al-Janabi AMS, Al-Ansari N, Bokde ND, Yaseen ZM. Hybridization of artificial intelligence models with nature inspired optimization algorithms for lake water level prediction and uncertainty analysis. <i>Alexandria Engineering Journal</i> 60(2): 2193–2208.</p><p class="pub__links"><a href="https://doi.org/10.1016/j.aej.2020.12.034" target="_blank" rel="noopener">doi:10.1016/j.aej.2020.12.034</a><span class="tag" data-i18n="pub.oa">open access</span></p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2020</span><div><p>Ferdowsi A, Hoseini SM, Farzin S, <b>Faramarzpour M</b>, Mousavi S-F. Shape optimization of gravity dams using a nature-inspired approach. <i>Journal of Soft Computing in Civil Engineering</i> 4(3): 65–78.</p><p class="pub__links"><a href="https://doi.org/10.22115/scce.2020.224492.1196" target="_blank" rel="noopener">doi:10.22115/scce.2020.224492.1196</a></p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2017</span><div><p><b>Faramarzpour M</b>, Irandoust M. Investigation of arching phenomenon in earth dams using Geo-Studio model (case study: Safarood dam). <i>Journal of Research in Ecology</i>.</p><p class="pub__links"><a href="https://ecologyresearch.info/documents/EC0395-1.pdf" target="_blank" rel="noopener">full text (PDF)</a></p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2017</span><div><p><b>Faramarzpour M</b>, Irandoust M. Hydraulic fracturing in earth dams using GeoStudio model (case study: Safarood Dam). <i>Applied Ecology and Environmental Research</i>.</p></div></li>
+    </ol>
+
+    <h3 class="subhead reveal" data-i18n="pub.b">Book chapter</h3>
+    <ol class="pubs" dir="ltr">
+      <li class="pub reveal"><span class="pub__yr">2022</span><div><p>Ferdowsi A, Mousavi SF, Hoseini SM, <b>Faramarzpour M</b>, Gandomi AH. A survey of PSO contributions to water and environmental sciences. In: Bozorg-Haddad O, Zolghadr-Asli B (eds) <i>Computational Intelligence for Water and Environmental Sciences</i>. Springer, Singapore, pp. 85–102.</p><p class="pub__links"><a href="https://doi.org/10.1007/978-981-19-2519-1_4" target="_blank" rel="noopener">doi:10.1007/978-981-19-2519-1_4</a></p></div></li>
+    </ol>
+
+    <h3 class="subhead reveal" data-i18n="pub.c">Conference papers</h3>
+    <ol class="pubs" dir="ltr">
+      <li class="pub reveal"><span class="pub__yr">2021</span><div><p>Ferdowsi A, Farzin S, Mousavi SF, <b>Faramarzpour M</b>, Hosseini SM. Shape optimization of gravity dam using invasive weed optimization algorithm. 5th Asia-Pacific Group International Symposium on Water and Dams, New Delhi, India.</p><p class="pub__links"><a href="https://www.cbip.org/ISRM-2022/ICOLD2021/Data/APG%20Symposium/Local/Full%20Papers/P60-A.Ferdowsi.pdf" target="_blank" rel="noopener">full paper (PDF)</a></p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2020</span><div><p>Emami K, Naghian M, Ferdowsi A, <b>Faramarzpour M</b>. Study and evaluation of the use of the dry-powder method in the development of the ceramic tile industry in Iran, with the approach of optimising water and energy consumption (in Persian). 3rd Iran Water and Wastewater Science and Engineering Congress, Shiraz.</p></div></li>
+      <li class="pub reveal"><span class="pub__yr">2020</span><div><p>Ferdowsi A, <b>Faramarzpour M</b>. Challenges and opportunities of water recycling in the production of ceramic tiles using the wet method in Iran (in Persian). 3rd Iran Water and Wastewater Science and Engineering Congress, Shiraz.</p></div></li>
+    </ol>
+
+    <div class="service reveal">
+      <div>
+        <h3 data-i18n="svc.review">Peer review</h3>
+        <ul class="plain"><li>Modeling Earth Systems and Environment</li><li>Pure and Applied Geophysics</li><li>Stochastic Environmental Research and Risk Assessment</li><li>Journal of Soft Computing in Water Engineering</li></ul>
+      </div>
+      <div>
+        <h3 data-i18n="svc.member">Memberships</h3>
+        <ul class="plain"><li data-i18n="svc.m1">International Association for Hydro-Environment Engineering and Research (IAHR)</li><li data-i18n="svc.m2">Iranian National Committee on Large Dams (IRCOLD)</li><li data-i18n="svc.m3">Iranian Hydraulic Association</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="kicker" data-i18n="exp.kicker">Teaching, practice and toolkit</p>
+      <h2 data-i18n="exp.title">What I teach, what I have built, what I use</h2>
+      <p class="section__sub" data-i18n="exp.sub">Teaching and laboratory work have run alongside my research since 2017; applied engineering experience keeps my models tied to real structures.</p>
+    </header>
+
+    <div class="timeline">
+      <article class="tl reveal">
+        <span class="tl__when" data-i18n="exp.w1">2018 – present</span>
+        <div class="tl__body">
+          <h3 data-i18n="exp.1.t">Lecturer, various universities and scientific centres</h3>
+          <p data-i18n="exp.1.p">Hydraulics, hydraulic laboratory, dam engineering and fluid mechanics; technical drawing and computer programming; industrial design and production methods, academic language and steel-framed buildings; and courses in civil engineering, mechanics, architecture and electrical and computer engineering. I design course materials, laboratory experiments and assessments.</p>
+        </div>
+      </article>
+      <article class="tl reveal">
+        <span class="tl__when" data-i18n="exp.w2">2017 – 2025</span>
+        <div class="tl__body">
+          <h3 data-i18n="exp.2.t">Teaching assistant, Department of Water Engineering</h3>
+          <p data-i18n="exp.2.p">Islamic Azad University, Science and Research Branch: teaching support, laboratory supervision, grading and student support.</p>
+        </div>
+      </article>
+      <article class="tl reveal">
+        <span class="tl__when" data-i18n="exp.w3">2023 – 2025</span>
+        <div class="tl__body">
+          <h3 data-i18n="exp.3.t">Hydraulic laboratory operator</h3>
+          <p data-i18n="exp.3.p">Flume and drainage tank: ran experiments and trained students.</p>
+        </div>
+      </article>
+      <article class="tl reveal">
+        <span class="tl__when" data-i18n="exp.w4">2014 – present</span>
+        <div class="tl__body">
+          <h3 data-i18n="exp.4.t">Applied engineering</h3>
+          <p data-i18n="exp.4.p">Technical-office, cost-estimation and safety roles on water and wastewater transmission pipelines (currently a 32 km line), riverbed improvement and bridge construction projects. This practical background informs how I frame questions about dams, rivers and aquifers.</p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="subhead reveal" data-i18n="tool.title">Toolkit</h3>
+    <div class="cards cards--4 toolkit">
+      <div class="tool reveal"><h4 data-i18n="tool.1.t">Process-based modelling</h4><ul class="chips"><li>SWAT</li><li>MODFLOW (GMS)</li><li>WEAP</li><li>GeoStudio</li><li data-i18n="tool.1.a">Scenario design</li><li data-i18n="tool.1.b">Uncertainty analysis</li></ul></div>
+      <div class="tool reveal" style="--d:80ms"><h4 data-i18n="tool.2.t">Machine learning and optimisation</h4><ul class="chips"><li>MARS</li><li>LSSVR</li><li>ANN</li><li>ANFIS</li><li>Bayesian networks</li><li>PSO · SO · IWO</li><li data-i18n="tool.2.a">Time-series prediction</li></ul></div>
+      <div class="tool reveal" style="--d:160ms"><h4 data-i18n="tool.3.t">Geospatial and remote sensing</h4><ul class="chips"><li>ArcGIS</li><li>QGIS</li><li data-i18n="tool.3.a">Remote sensing for hydrology and agriculture</li><li data-i18n="tool.3.b">Climate-data processing and downscaling</li></ul></div>
+      <div class="tool reveal" style="--d:240ms"><h4 data-i18n="tool.4.t">Programming and communication</h4><ul class="chips"><li>Python (NumPy, Pandas, scikit-learn)</li><li>MATLAB</li><li>R</li><li>Git</li><li data-i18n="tool.4.a">English (fluent) · Persian (native)</li></ul></div>
+    </div>
+
+    <h3 class="subhead reveal" data-i18n="gal.title">In the field and the classroom</h3>
+    <div class="gallery">
+      <figure class="g g--wide reveal" style="--ar:1.333"><img loading="lazy" src="assets/img/field-canal.jpg" width="1600" height="1200" alt="Concrete irrigation canal with blue railings leading to a regulating structure" data-i18n-alt="gal.1.alt"><figcaption data-i18n="gal.1.cap">Field visit: irrigation canal and regulating structure</figcaption></figure>
+      <figure class="g g--wide reveal" style="--ar:1.167;--d:100ms"><img loading="lazy" src="assets/img/field-gates.jpg" width="1600" height="1371" alt="Gated concrete hydraulic structure beside a reservoir" data-i18n-alt="gal.2.alt"><figcaption data-i18n="gal.2.cap">Field visit: gated hydraulic structure</figcaption></figure>
+      <figure class="g g--tall reveal" style="--ar:.667"><img loading="lazy" src="assets/img/teaching-1.jpg" width="900" height="1350" alt="Lecturing at a lectern with a laptop" data-i18n-alt="gal.3.alt"><figcaption data-i18n="gal.3.cap">Lecturing</figcaption></figure>
+      <figure class="g g--tall reveal" style="--ar:.667;--d:100ms"><img loading="lazy" src="assets/img/teaching-2.jpg" width="900" height="1350" alt="Working at the lectern during a class" data-i18n-alt="gal.4.alt"><figcaption data-i18n="gal.4.cap">In class</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- OUTLOOK -->
+<section class="section section--tint" id="outlook">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="kicker" data-i18n="out.kicker">Looking ahead</p>
+      <h2 data-i18n="out.title">The next two to five years</h2>
+      <p class="section__sub" data-i18n="out.sub">I want an academic career in which I keep learning from new institutions, disciplines and colleagues, and pass on what I learn. Over the next years I aim to widen the modelling expertise from my Ph.D. into a collaborative programme at the meeting point of hydrology, hydraulics, ecology and agriculture.</p>
+    </header>
+
+    <div class="phases">
+      <article class="phase reveal"><span class="phase__when" data-i18n="ph.1.w">Years 1 – 2</span><h3 data-i18n="ph.1.t">Deepen</h3><p class="phase__sub" data-i18n="ph.1.s">From thesis to a reproducible workflow</p>
+        <ul class="ticks"><li data-i18n="ph.1.a">Publish the SWAT–MODFLOW scenario work from my thesis.</li><li data-i18n="ph.1.b">Combine process-based and machine-learning models (hybrid and physics-informed approaches) for groundwater–river exchange.</li><li data-i18n="ph.1.c">Release code and data openly with each paper.</li></ul></article>
+      <article class="phase reveal" style="--d:100ms"><span class="phase__when" data-i18n="ph.2.w">Years 2 – 3</span><h3 data-i18n="ph.2.t">Broaden</h3><p class="phase__sub" data-i18n="ph.2.s">Where hydraulics meets ecology</p>
+        <ul class="ticks"><li data-i18n="ph.2.a">Work with fisheries scientists and ecologists on fish passage, where flow hydraulics, structure geometry and optimisation matter.</li><li data-i18n="ph.2.b">Extend the groundwater work to river–aquifer connectivity, habitat and agricultural water use.</li><li data-i18n="ph.2.c">Learn field and ecological methods from collaborators and co-author across disciplines.</li></ul></article>
+      <article class="phase reveal" style="--d:200ms"><span class="phase__when" data-i18n="ph.3.w">Years 3 – 5</span><h3 data-i18n="ph.3.t">Lead</h3><p class="phase__sub" data-i18n="ph.3.s">An independent research line</p>
+        <ul class="ticks"><li data-i18n="ph.3.a">Lead a line of work on climate-adaptive water management across hydrology, hydraulic structures and ecosystems.</li><li data-i18n="ph.3.b">Supervise M.Sc. and Ph.D. students and teach at university level.</li><li data-i18n="ph.3.c">Build collaborations across institutions and countries; stay active as a reviewer.</li></ul></article>
+    </div>
+
+    <h3 class="subhead reveal" data-i18n="q.title">Questions I want to work on</h3>
+    <ol class="questions">
+      <li class="reveal" data-i18n="q.1">How can process-based and data-driven models be combined so that groundwater–river exchange stays predictable under climate change and limited data?</li>
+      <li class="reveal" style="--d:80ms" data-i18n="q.2">Which management strategies keep aquifers and rivers sustainable under drought and future climate scenarios, and how can the results be made decision-ready?</li>
+      <li class="reveal" style="--d:160ms"><span class="new" data-i18n="q.new">New direction</span> <span data-i18n="q.3">How do dams, weirs and fishways, together with groundwater–surface water exchange, shape habitat and fish passage in regulated rivers?</span></li>
+    </ol>
+
+    <div class="bring reveal">
+      <div><h3 data-i18n="br.1.t">What I bring</h3><p data-i18n="br.1.p">A tested SWAT–MODFLOW–machine-learning workflow; a hydraulic-structures background that is rare in groundwater groups; eight years of teaching and laboratory supervision; and experience in writing and peer review.</p></div>
+      <div><h3 data-i18n="br.2.t">What I am looking for</h3><p data-i18n="br.2.p">A research group and mentor in a new institution; collaboration with neighbouring fields such as fisheries and ecohydrology; exposure to new methods and data; and a place where my work can be published, shared and built upon.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact__bg" aria-hidden="true"></div>
+  <div class="wrap contact__inner">
+    <p class="kicker kicker--light reveal" data-i18n="ct.kicker">Contact</p>
+    <h2 class="reveal" data-i18n="ct.title">I would be glad to discuss how my work could fit your group.</h2>
+    <div class="contact__cta reveal">
+      <a class="btn btn--primary btn--lg" href="mailto:mahtab.faramarzpour.research@gmail.com"><svg class="ic"><use href="#i-mail"/></svg><span>mahtab.faramarzpour.research@gmail.com</span></a>
+    </div>
+    <ul class="contact__links reveal">
+      <li><a href="https://orcid.org/0009-0003-6999-8171" target="_blank" rel="noopener"><svg class="ic"><use href="#i-orcid"/></svg>ORCID 0009-0003-6999-8171</a></li>
+      <li><a href="https://scholar.google.com/citations?user=OEMvm3UAAAAJ&hl=en" target="_blank" rel="noopener"><svg class="ic"><use href="#i-scholar"/></svg>Google Scholar</a></li>
+      <li><a href="https://github.com/MahtabFaramarzpour" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub</a></li>
+    </ul>
+    <p class="contact__note reveal" data-i18n="ct.note">CV and research portfolio available on request.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span>© <span id="year">2026</span> Mahtab Faramarzpour</span>
+    <a href="#top" data-i18n="ft.top">Back to top</a>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
